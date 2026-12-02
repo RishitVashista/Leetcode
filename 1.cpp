@@ -13,7 +13,8 @@ int main(){
 
             }
             if(arr[i]+arr[j]== target){
-                cout<< i,j;
+                cout<< i , j ;// return the index 
+                cout<< arr[i]<< "  "<< arr[j];// return the exact value 6 8
             }
         }
     }
