@@ -3,7 +3,7 @@
 #include<vector> // include vectors library
 using namespace std;
 int main(){
-    vector<int>num={4,2,1,1,2};// to find the unique one 
+    vector<int>num={11,12,12,12,3,3};// to find the unique one 
     int ans=0 ;
     for(int val : num){
         ans^=val ;
