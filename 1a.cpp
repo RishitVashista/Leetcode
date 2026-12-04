@@ -1,4 +1,6 @@
- #include<iostream>
+// {2,6,5,8,11} target=14 two sum array 
+// optimal method
+#include<iostream>
 #include<algorithm>
 using namespace std;
 
